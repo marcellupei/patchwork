@@ -1,5 +1,7 @@
 # Architecture
 
+See [project status](PROJECT_STATUS.md) for the preservation record and verification limits.
+
 *Canonical, reconstructed 2026-07-27 from the deployed system (the original 05 Architecture was lost). This describes what actually runs, not a plan. Kept in the repo under version control.*
 
 ## Shape

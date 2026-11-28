@@ -1,5 +1,7 @@
 # 🧩 Patchwork
 
+Continuity notes: [project status](PROJECT_STATUS.md), [architecture](ARCHITECTURE.md), and [roadmap](ROADMAP.md).
+
 **The patient friend who knows computers, and admits when they don't.**
 
 Patchwork is a free, open-source, multilingual tech assistant for non-technical people. You describe a problem in your own words; Patchwork searches authoritative public sources (vendor documentation, official wikis, Stack Exchange) live, and explains the fix at the level of detail *you* choose.

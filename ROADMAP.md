@@ -1,5 +1,7 @@
 # Roadmap
 
+See [project status](PROJECT_STATUS.md) for the current handoff and next preservation step.
+
 This is a direction, not a promise of dates. Patchwork grows slowly and on purpose: the moat is trust, and trust is not rushed. Everything here is subject to the locked decisions in [POSITIONING.md](POSITIONING.md).
 
 ## Now — v1, live
